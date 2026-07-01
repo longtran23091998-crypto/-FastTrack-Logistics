@@ -1,0 +1,6 @@
+"Trong lập trình, khi nào tôi nên dùng switch-case thay vì một chuỗi if-else if liên tiếp? Hãy cho tôi một ví dụ ngắn gọn để phân biệt."
+
+Tôi định dùng cấu trúc if-else để kiểm tra biến 'Service Type' có các giá trị chuỗi như 'STANDARD', 'EXPRESS'. Thiết kế này có tối ưu về mặt Clean Code chưa, hay tôi nên dùng cấu trúc khác?"
+
+Code switch-case của tôi ở nhánh 'STANDARD' đang bị chạy lọt xuống cả nhánh 'EXPRESS' dù tôi truyền đúng tham số. Giải thích cho tôi hiện tượng này (fall-through) mà không cần viết lại toàn bộ code."
+
